@@ -296,3 +296,33 @@ body{color-scheme:light}
 .kakao-q a{display:inline-block;margin-left:4px;padding:2px 10px;border-radius:999px;background:#FEE500;color:#191919;font-weight:800;text-decoration:none;white-space:nowrap}
 .done-k{margin:14px 0 16px;word-break:keep-all}
 .btn-kakao{background:#FEE500;color:#191919;width:100%;max-width:420px}
+/* 11-30 추가: 선생님·일주일 사진·리포트 화면·영상·신청과 결제 */
+.teach{margin-top:8px}
+.days,.shots{display:grid;gap:8px;margin:24px auto 8px}
+.days figure,.shots figure{margin:0}
+.days img{aspect-ratio:4/3;object-fit:cover}
+.days figcaption,.shots figcaption{padding:8px 2px 0;font-size:15px;line-height:1.5}
+.days figcaption b,.shots figcaption b{display:block;font-size:16px}
+.shots img{background:#fff}
+.film{margin:24px auto 28px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.film figcaption{padding:8px 2px 0;font-size:15px;color:var(--mut)}
+.pay{margin-top:40px}
+.pay h3{font-size:22px;margin:28px 0 10px}
+.steps{list-style:none;counter-reset:st;padding:0;margin:0 0 12px;display:grid;gap:10px}
+.steps li{counter-increment:st;position:relative;padding:0 0 0 44px;min-height:32px}
+.steps li::before{content:counter(st);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps b{display:block}
+.refund td:first-child{white-space:normal}
+@media (min-width:720px){.days,.shots{grid-template-columns:repeat(3,1fr)}}
+.refund.after td,.refund.after th{white-space:normal!important;text-align:left!important}
+.refund.after td:first-child{width:38%;font-weight:700}
+.refund.after small{color:var(--mut)}
+.film iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:#000}
+.stages{display:grid;gap:28px;margin:20px auto 24px}
+.stages h4{margin:0 0 6px;font-size:19px;padding-bottom:6px;border-bottom:2px solid var(--navy)}
+@media (min-width:960px){.stages{grid-template-columns:repeat(3,1fr);gap:32px}}
+.cert .certs{list-style:none;padding:0;margin:16px 0;display:grid;gap:10px}
+.cert .certs li{background:#fff;color:var(--ink);border-radius:10px;padding:12px 14px;line-height:1.55}
+.cert .certs b{display:block;color:var(--navy)}
+.cert .days.two{grid-template-columns:1fr 1fr}
