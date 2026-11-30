@@ -326,3 +326,9 @@ body{color-scheme:light}
 .cert .certs li{background:#fff;color:var(--ink);border-radius:10px;padding:12px 14px;line-height:1.55}
 .cert .certs b{display:block;color:var(--navy)}
 .cert .days.two{grid-template-columns:1fr 1fr}
+.hero-more{display:inline-block;margin:0 0 12px;padding:6px 0;color:#fff;font-size:16px;text-decoration:underline;text-underline-offset:4px}
+.books{margin:12px 0 20px}
+.books summary{cursor:pointer;padding:12px 0;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.books dl{margin:8px 0 0;display:grid;gap:10px}
+.books dt{font-weight:700}
+.books dd{margin:2px 0 0;line-height:1.55;opacity:.9}
