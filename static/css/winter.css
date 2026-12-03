@@ -334,3 +334,5 @@ body{color-scheme:light}
 .books dd{margin:2px 0 0;line-height:1.55;opacity:.9}
 .hero-price .pct{font-style:normal;font-size:14px;font-weight:700;background:#e53935;color:#fff;border-radius:4px;padding:1px 6px;margin-left:4px;vertical-align:middle}
 .off b{color:#e53935}
+.hero-price.sp .row{white-space:nowrap}
+@media (max-width:400px){.hero-price.sp .row b{font-size:40px}.hero-price.sp .row+.row b{font-size:32px}.hero-price .pct{font-size:12px;padding:1px 4px;margin-left:2px}}
