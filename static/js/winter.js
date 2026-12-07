@@ -146,3 +146,20 @@
   document.head.appendChild(css);
   document.body.appendChild(a);
 })();
+
+// 레벨별 교재: 레벨을 누르면 그 레벨 교재 그림과 이름으로 바뀐다(커리큘럼 페이지와 같은 동작)
+document.querySelectorAll(".books").forEach(function (b) {
+  var tabs = b.querySelector(".bk-tabs"), img = b.querySelector("img"), list = b.querySelector(".bk-list");
+  tabs.addEventListener("click", function (e) {
+    var t = e.target.closest("button");
+    if (!t) return;
+    tabs.querySelector("[aria-pressed=true]").setAttribute("aria-pressed", "false");
+    t.setAttribute("aria-pressed", "true");
+    img.src = t.dataset.img;
+    img.alt = t.textContent + " 교재";
+    list.textContent = t.dataset.books;
+    // 잘려 보이던 다음 레벨이 보이게 누른 버튼을 가운데로
+    var smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    tabs.scrollTo({ left: t.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - t.offsetWidth) / 2, behavior: smooth ? "smooth" : "auto" });
+  });
+});
